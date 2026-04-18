@@ -1,2 +1,10 @@
-# Expotraffic23
-tradeshow traffic
+node_modules
+.next
+out
+.env
+.env.local
+.env.*.local
+.DS_Store
+*.log
+.vercel
+coverage
