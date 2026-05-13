@@ -34,6 +34,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
     // Company pages
     { path: '/about', priority: 0.7, changeFreq: 'monthly' },
+    { path: '/faq', priority: 0.8, changeFreq: 'monthly' },
+    { path: '/for-producers', priority: 0.8, changeFreq: 'monthly' },
     { path: '/pricing', priority: 0.9, changeFreq: 'monthly' },
     { path: '/contact', priority: 0.8, changeFreq: 'yearly' },
     { path: '/portfolio', priority: 0.7, changeFreq: 'monthly' },

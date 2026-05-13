@@ -22,23 +22,23 @@ export const metadata = buildMetadata({
 const FAQS = [
   {
     q: 'What is a tradeshow headshot activation?',
-    a: 'A headshot activation is a branded, on-site professional photo studio set up inside your tradeshow booth. Our photographers shoot, retouch, and deliver high-quality headshots to each attendee within seconds. In exchange, you capture their data — generating 250+ qualified leads per day while your sales team holds 10-90 minute conversations with prospects who happily wait in line.',
+    a: 'A headshot activation is a professionally lit, on-site photo studio set up inside your tradeshow booth. Steven shoots, retouches, and delivers headshots to each attendee within 60 seconds. Each guest registers with their name and email — generating 250+ opt-in named contacts per day while your sales team holds 10 to 45 minute conversations with prospects who wait in line.',
   },
   {
     q: 'How many leads can we expect per day?',
-    a: 'A single-station headshot lounge reliably captures about 250 unique leads every 8-hour tradeshow day, or roughly 700 leads across a 2.5-day show. With multiple stations or anchor-sponsor booths, we\'ve produced 4x year-over-year lead volume for clients like AWS.',
+    a: 'A single-station headshot lounge reliably captures about 250 unique leads every 8-hour tradeshow day, or roughly 700 leads across a 2.5-day show. With multiple stations or anchor-sponsor booths, we\'ve produced 4× year-over-year lead volume for clients like AWS.',
+  },
+  {
+    q: 'What does the lead export look like?',
+    a: 'At the close of the show — or at the end of each show day if preferred — you receive a clean .CSV of every registered guest: name, email, and timestamp. No API work, no integration dependencies. Just a clean file ready to load into your team\'s workflow.',
   },
   {
     q: 'Do you travel outside Las Vegas?',
-    a: 'Yes. We\'re based in Las Vegas and deploy anywhere in the continental US — Anaheim, Orlando, Chicago, Atlanta, Austin, Boston, and anywhere planes fly. Las Vegas Convention Center, Venetian Expo, Mandalay Bay, Caesars Forum, and Javits Center are home ground.',
-  },
-  {
-    q: 'Who hires the ExpoTraffic headshot lounge?',
-    a: 'Typically expo producers (who then resell to a sponsor), anchor exhibitors, or brands running SKOs and user conferences. Past clients include LinkedIn, IBM, Amazon, AWS, CrowdStrike, Dell-EMC, SAP, Pepsi, Toyota, Kia, TravelZoo, Saatchi & Saatchi, and Uber.',
+    a: 'Yes. We\'re based in Las Vegas and deploy anywhere in the continental US — San Diego, Anaheim, Austin, New Orleans, Orlando, Nashville, Atlanta, Washington D.C., and anywhere the show takes us.',
   },
   {
     q: 'What does a headshot activation cost?',
-    a: 'Pricing scales with show length, number of stations, and retouching volume. Typical 2-3 day activations start in the low five figures and include photography, real-time retouching, branded delivery, lead data capture, and full on-site staffing. See our pricing page for full detail.',
+    a: 'Trade show activations start at $5,000/day in Las Vegas (standard 3-day convention: $15,000, all-inclusive). Out-of-market is $6,000/day. SKO rates start at $4,500/day per photographer. 50% deposit upon booking, balance due approximately two weeks before the event. See the pricing page for full detail.',
   },
 ];
 
@@ -64,7 +64,7 @@ export default function HomePage() {
         <div className="mx-auto grid max-w-[88rem] gap-16 px-6 pb-20 pt-20 lg:grid-cols-[1.1fr_0.9fr] lg:gap-24 lg:px-10 lg:pb-32 lg:pt-28">
           <div className="stagger max-w-3xl">
             <div className="inline-flex items-center gap-2 rounded-full border border-ink-900/15 bg-ink-100/50 px-4 py-1.5 text-xs uppercase tracking-[0.2em] text-ink-700">
-              <span className="h-1.5 w-1.5 rounded-full bg-amber-500" /> Las Vegas · Since 2009
+              <span className="h-1.5 w-1.5 rounded-full bg-amber-500" /> Las Vegas · Since 2017
             </div>
 
             <h1 className="mt-8 font-serif text-display-xl font-medium tracking-tight text-ink-900">
@@ -190,10 +190,10 @@ export default function HomePage() {
 
           <ol className="grid gap-12 lg:grid-cols-4">
             {[
-              { n: '01', t: 'Plan & pre-market', d: 'We scope stations, staffing, backdrops, and lead-capture fields. Branded assets go out to your sales team 30 days before the show.' },
-              { n: '02', t: 'On-site activation', d: 'A-team photographers shoot, coach, and retouch on-site. Your sales reps stand in the line — closing deals while attendees wait.' },
-              { n: '03', t: 'Instant delivery', d: 'Each attendee receives a branded email and SMS with their retouched headshot within 60 seconds. Every image is lead-captured.' },
-              { n: '04', t: 'Post-show data', d: 'Full lead export, CRM-ready, with custom fields. Measurable ROI — not a tote bag in a trash can.' },
+              { n: '01', t: 'Six weeks out', d: 'Kickoff call. We confirm booth dimensions, electrical access, and WiFi. You send us your brand guidelines if you\'d like the registration experience customized with your logo.' },
+              { n: '02', t: 'Show day', d: 'Doors open and so does the line. A QR code at the back of the queue lets guests register in under 30 seconds. Steven runs the camera — no interns, no subcontractors.' },
+              { n: '03', t: 'Instant delivery', d: 'Within 60 seconds of their last shot, a personalized email arrives with a link to the guest\'s private gallery — six or more retouched headshots, branded with your logo.' },
+              { n: '04', t: 'End of show', d: 'You receive a clean .CSV of every registered guest — name, email, and timestamp. Delivery at close of show, or at end of each day if you prefer.' },
             ].map((s) => (
               <li key={s.n} className="relative">
                 <div className="font-serif text-sm text-amber-500">{s.n}</div>
@@ -205,7 +205,67 @@ export default function HomePage() {
         </div>
       </section>
 
+      {/* ========== AI RETOUCHING CALLOUT ========== */}
+      <section className="border-t border-ink-900/10 py-24 md:py-32">
+        <div className="mx-auto max-w-[88rem] px-6 lg:px-10">
+          <div className="grid gap-16 lg:grid-cols-[1fr_1.5fr]">
+            <div>
+              <div className="text-xs uppercase tracking-[0.3em] text-amber-500">Real-time AI retouching</div>
+              <h2 className="mt-4 font-serif text-display-lg text-ink-900">
+                Every headshot is retouched before it leaves the <em className="italic">booth</em>.
+              </h2>
+            </div>
+            <div className="max-w-prose-wide">
+              <div className="rounded-2xl border-l-4 border-amber-500 bg-ink-100/50 px-8 py-6">
+                <p className="text-lg leading-relaxed text-ink-700">
+                  Real-time AI retouching processes every image automatically — smoothing skin, removing glasses glare, cleaning the background, correcting brightness — in the time it takes the guest to walk back to your sales team. Not batch-edited the night before. Not &ldquo;we&rsquo;ll send finals in two weeks.&rdquo; Their photo is in their inbox before they reach the next exhibitor.
+                </p>
+                <p className="mt-4 font-medium text-ink-900">Every image. Every guest. Included.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       <TestimonialGrid />
+
+      {/* ========== FOR PRODUCERS ========== */}
+      <section className="border-t border-ink-900/10 bg-amber-500/5 py-24 md:py-32">
+        <div className="mx-auto max-w-[88rem] px-6 lg:px-10">
+          <div className="grid gap-16 lg:grid-cols-[1.2fr_0.8fr]">
+            <div>
+              <div className="text-xs uppercase tracking-[0.3em] text-amber-500">Show producers &amp; event agencies</div>
+              <h2 className="mt-4 font-serif text-display-lg text-ink-900">
+                You sell the booth. We make it the one <em className="italic">everyone remembers</em>.
+              </h2>
+              <p className="mt-6 max-w-2xl text-lg leading-relaxed text-ink-700">
+                Some of the longest-running relationships in ExpoTraffic&rsquo;s history aren&rsquo;t with exhibiting brands — they&rsquo;re with the teams that manage them. We&rsquo;ve been the exclusive headshot partner at CSCMP EDGE Conference for eight consecutive years.
+              </p>
+              <div className="mt-8">
+                <Link href="/for-producers" className="inline-flex items-center gap-2 rounded-full bg-ink-900 px-7 py-3.5 text-sm font-medium text-ink-50 hover:bg-amber-500">
+                  For show producers &amp; agencies <span aria-hidden="true">→</span>
+                </Link>
+              </div>
+            </div>
+            <aside className="self-center">
+              <ul className="space-y-3 text-sm text-ink-700">
+                {[
+                  'A fully turnkey activation — no logistics on your end',
+                  'White-labeled experience branded to your exhibitor',
+                  'Steven personally on the floor, every time',
+                  '200–300 named, opt-in contacts per day per exhibitor',
+                  'Consistent output your exhibitors will use and share',
+                ].map((item) => (
+                  <li key={item} className="flex items-start gap-3">
+                    <span className="mt-0.5 text-amber-500">—</span>
+                    <span>{item}</span>
+                  </li>
+                ))}
+              </ul>
+            </aside>
+          </div>
+        </div>
+      </section>
 
       {/* ========== LAS VEGAS + EVENTS SHORTCUTS ========== */}
       <section className="py-24 md:py-32">
